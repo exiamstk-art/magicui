@@ -15,6 +15,15 @@
 
 Visit https://magicui.design/docs to view the documentation.
 
+## Agent Skill
+
+The [`magic-ui` skill](skills/magic-ui/SKILL.md) teaches coding agents to pick, install and integrate Magic UI components. Install it with the [`skills`](https://github.com/vercel-labs/skills) CLI (Node.js 22+) for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents:
+
+```bash
+npx skills add magicuidesign/magicui                    # interactive: choose agents
+npx skills add magicuidesign/magicui -a claude-code -y  # Claude Code, this project
+```
+
 ## Contributing
 
 Visit our [contributing guide](https://github.com/magicuidesign/magicui/blob/main/CONTRIBUTING.md) to learn how to contribute. It only takes ~5 minutes to add your own!
